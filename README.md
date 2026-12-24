@@ -1,5 +1,9 @@
 # AETHER TIDES
 
+[![make.fun competition](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/mcbbssss/aether-tides/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/mcbbssss/aether-tides/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+
 An open-sea sailing adventure in a single HTML file. Open `game/index.html` in any modern browser — no build step, no dependencies, works offline. Or serve it locally with `node serve.ts`, then open http://localhost:8080.
 
 ## Story

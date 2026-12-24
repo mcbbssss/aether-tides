@@ -1,4 +1,5 @@
-// AETHER TIDES hand-in program (Node 22+, standard library only).
+// AETHER TIDES — an open-sea sailing adventure (seven islands, three Aether Cores, one Leviathan).
+// Hand-in program (Node 22+, standard library only).
 // The game is the static site under game/ (game/index.html, no build step, no network).
 // This copies game/ and screenshots/ to /output (or $MAKEFUN_OUTPUT_DIR outside the
 // grader) and writes /output/dossier.json with the vendored make.fun library.
@@ -23,5 +24,6 @@ const caps: DossierCaps = {
   game_path_max_bytes: 1000,
 };
 
-writeFileSync(join(out, 'dossier.json'), buildDossier(out, caps));
-console.log('dossier.json written to', out);
+const dossier = buildDossier(out, caps);
+writeFileSync(join(out, 'dossier.json'), dossier);
+console.log(`AETHER TIDES dossier.json (${dossier.length} bytes) written to`, out);
